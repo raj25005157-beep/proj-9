@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glow Beauty Salon</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <h1>Glow Beauty Salon</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#booking">Book Online</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Relax. Refresh. Renew.</h2>
+    <p>Your trusted salon for beauty and wellness.</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <h3>Facial Treatments</h3>
+        <p>Deep cleansing, hydration, and rejuvenation for glowing skin.</p>
+      </div>
+      <div class="service-card">
+        <h3>Hair Styling</h3>
+        <p>Trendy cuts, coloring, and professional styling for every occasion.</p>
+      </div>
+      <div class="service-card">
+        <h3>Spa & Massage</h3>
+        <p>Relaxing massages and spa therapies to relieve stress.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section id="booking" class="section">
+    <h2>Book an Appointment</h2>
+    <form class="form" id="bookingForm">
+      <div class="field">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+      </div>
+      <div class="field">
+        <label for="service">Select Service</label>
+        <select id="service" required>
+          <option value="">Choose...</option>
+          <option>Facial Treatments</option>
+          <option>Hair Styling</option>
+          <option>Spa & Massage</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" required>
+      </div>
+      <button type="submit">Submit Booking</button>
+    </form>
+    <p id="status"></p>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section">
+    <h2>Before & After Gallery</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="before1.jpg" alt="Before treatment">
+        <img src="after1.jpg" alt="After treatment">
+      </div>
+      <div class="gallery-item">
+        <img src="before2.jpg" alt="Before hair styling">
+        <img src="after2.jpg" alt="After hair styling">
+      </div>
+      <div class="gallery-item">
+        <img src="before3.jpg" alt="Before facial">
+        <img src="after3.jpg" alt="After facial">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>© 2025 Glow Beauty Salon • Modinagar, UP</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('bookingForm');
+    const status = document.getElementById('status');
+    form.addEventListener('submit', e=>{
+      e.preventDefault();
+      status.textContent = "Booking submitted successfully!";
+      form.reset();
+    });
+  </script>
+</body>
+</html>
